@@ -1,0 +1,23 @@
+# Core
+numpy==1.26.4
+matplotlib==3.10.0
+opencv-python==4.11.0.86
+Pillow==11.1.0
+
+# Machine Learning
+scikit-learn==1.6.1
+scikit-image==0.25.2
+PyWavelets==1.8.0
+
+# Deep Learning
+tensorflow==2.18.0
+
+# Object Detection
+ultralytics==8.3.130
+
+# Web Interface
+gradio==5.29.0
+
+# Notebook Utilities
+ipywidgets==8.1.5
+kaggle==1.6.17

@@ -1,0 +1,79 @@
+# ===========================
+# Credentials & Secrets
+# ===========================
+kaggle.json
+*.json
+!package.json
+
+# ===========================
+# Large Model & Dataset Files
+# ===========================
+*.keras
+*.h5
+*.pt
+*.pth
+*.onnx
+*.zip
+*.tar
+*.tar.gz
+Dataset/
+
+# ===========================
+# Python
+# ===========================
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+*.so
+
+# ===========================
+# Virtual Environments
+# ===========================
+venv/
+.venv/
+env/
+.env/
+ENV/
+
+# ===========================
+# Jupyter Notebook Checkpoints
+# ===========================
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/
+
+# ===========================
+# IDE / Editor
+# ===========================
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# ===========================
+# OS Files
+# ===========================
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ===========================
+# Logs & Temp
+# ===========================
+*.log
+*.tmp
+*.bak
+logs/
+runs/
+
+# ===========================
+# Google Colab / Drive
+# ===========================
+/content/
+drive/
